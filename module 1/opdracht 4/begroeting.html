@@ -6,26 +6,20 @@
     <title>Mijn eerste javascript</title>
 </head>
 <body>
-    <h1>Welkom bij JavaScript!</h1>
-    <button onclick="toonBericht()">Klik op mij!</button>
-
-    <button onclick="toonBericht2()">klik ook op mij!</button>
-
-    <button onclick="toonBericht3()">klik ook nog op mij!</button>
+    <h1>Welkom bij JavaScript!</h1>`
+    <button onclick="begroetGebruiker()">Klik hier voor een begroeting</button>
 
      <script>
-        function toonBericht() {
-            alert("Hallo! Dit is JavaScript in actie!");
-        }
 
-         function toonBericht2() {
-            alert("hoi dit is mijn tweede knop!");
-        }
+    function begroetGebruiker() {
+     
+      let naam = prompt("Wat is je naam?");
 
-        function toonBericht3() {
-            alert("hoi dit is mijn derde knop!");
-            alert("hoi dit is mijn vierde knop!");
-        }
+      let leeftijd = prompt("Hoe oud ben je?");
+
+      alert("Hallo " + naam + ", je bent " + leeftijd + " jaar oud!");
+    }
+
     </script>
 </body>
 </html>
