@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <title>Favoriete dier</title>
+</head>
+<body>
+  <button id="vraagbutton">Kies je favoriete dier</button>
+  <p id="resultaat"></p>
+
+  <script>
+    const knop = document.getElementById("vraagbutton");
+    const resultaat = document.getElementById("resultaat");
+
+    knop.addEventListener("click", function () {
+      const dier = prompt("Wat is je favoriete dier?");
+
+      if (dier === "hond" || dier === "Hond") {
+        resultaat.textContent = "Dat is ook mijn favoriet!";
+      } else {
+        resultaat.textContent = "Leuk! Ik hou meer van honden.";
+      }
+    });
+  </script>
+</body>
+</html>
