@@ -1,0 +1,20 @@
+1. let 1stePoging = 10;
+ongeldig, een variabelenaam mag niet met een cijfer beginnen
+
+2. let eerstePoging = 10;
+deze is geldig, geen fout melding en het is met camelcase want
+het tweede woord (poging) begint met een hoofdletter
+
+3. let eerste_poging = 10;
+deze is geldig, geen fout melding
+
+4. let EerstePoging = 10;
+deze is geldig, geen fout melding
+
+5. let EERSTEPOGING = 10;
+deze is geldig, geen fout melding
+
+6. let for = 10;
+for, dit is een gereserveerd woord in JavaScript en 
+het wordt al gebruikt voor de for-lus, 
+dus je kunt het niet als variabelenaam gebruiken
