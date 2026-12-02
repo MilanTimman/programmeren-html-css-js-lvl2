@@ -1,0 +1,18 @@
+let a = 25;
+number want het is een nummer
+let b = "25";
+string
+let c = true;
+boolean
+let d = "true";
+string
+let e;
+undefined
+let f = null;
+object(staat bij de let op)
+let g = 3.14;
+number
+let h = "Hello";
+string
+
+Ik had ze allemaal goed!!
