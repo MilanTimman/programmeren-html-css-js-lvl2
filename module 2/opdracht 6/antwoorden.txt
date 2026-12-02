@@ -1,0 +1,4 @@
+1. let Kleur = "Blauw";
+2. let temperatuur = 25;
+3. let procent = 100;
+4. let aantalLeerlingenInKlas = 30;
