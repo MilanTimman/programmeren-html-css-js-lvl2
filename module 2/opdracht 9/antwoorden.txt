@@ -1,0 +1,4 @@
+test1 en test2 zijn anders omdat test2 "" deze aanhalingstekens heeft en
+daarom een string word inplaats van een number. Het zelfde geld voor
+test3 en test4, test4 heeft dan de aanhalingstekens waardoor het een 
+string word inplaats van een boolean
