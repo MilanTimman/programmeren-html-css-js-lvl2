@@ -1,0 +1,3 @@
+ik denk dat de buitenblock rood word omdat het buiten de accolades van binnenblock 
+staan en daarom denk ik dat het binnenblock blauw word, omdat dat dus binnen de 
+accolades staat
