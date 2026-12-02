@@ -1,0 +1,9 @@
+Waarom heeft een variabele een naam nodig?
+Een variabele heeft een naam nodig zodat je een waarde 
+in het geheugen makkelijk kunt terugvinden en gebruiken 
+zonder het geheugenadres te hoeven onthouden
+
+Wat is het verschil tussen het geheugen en een variabele?
+Het geheugen is de fysieke opslagruimte van de computer, 
+terwijl een variabele een benoemde plek in dat geheugen is 
+waar een bepaalde waarde in staat
