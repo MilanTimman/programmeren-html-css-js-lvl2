@@ -1,0 +1,16 @@
+1. De naam van een gebruiker (kan veranderen tijdens het gebruik)
+De naam kan tijdens het gebruik veranderen, dus de variabele moet opnieuw een waarde kunnen krijgen
+let gebruikersnaam = "Sam";
+
+2. De waarde van PI (3.14159)
+PI is een vaste waarde die nooit verandert en met const voorkom je dat je hem per ongeluk weg haalt
+const PI = 3.14159;
+
+3. Een teller die steeds 1 hoger wordt
+de waarde word steeds aangepast dus het word let
+
+4. Het huidige jaar (verandert niet terwijl het programma draait)
+const want dat verandert niet terwijl het programma draait
+
+5. Een score in een game (verandert vaak)
+let want de waarde moet kunnen veranderen
