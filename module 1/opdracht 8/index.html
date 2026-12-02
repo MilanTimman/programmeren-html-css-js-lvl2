@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mijn eerste javascript</title>
+</head>
+<body>
+    <h1>Welkom bij JavaScript!</h1>`
+
+     <script>
+
+    // Deze regel code maakt een nieuwe, herbruikbare 
+    // functie aan met de naam begroetGebruiker
+    function begroetGebruiker() {
+
+    //   Deze twee regels code openen een pop-upvenster 
+    //   in de browser om de gebruiker een vraag te stellen 
+    //   en slaan het ingevulde antwoord op in een variabele
+      let naam = prompt("Wat is je naam?");
+      let leeftijd = prompt("Hoe oud ben je?");
+
+   
+    //   Deze regel code opent een pop-upvenster in de 
+    //   browser met een samengestelde begroeting waarin 
+    //   de eerder opgeslagen naam en leeftijd zijn verwerkt
+      alert("Hallo " + naam + ", je bent " + leeftijd + " jaar oud!");
+    }
+
+    // deze regel zorgt ervoor dat je de pop-upvensters krijgt 
+    // wanneer je de pagina opent
+    begroetGebruiker();
+
+    </script>
+</body>
+</html>
