@@ -1,0 +1,4 @@
+fall-through:
+
+fall-through betekent dat een switch na een kloppende 
+case doorloopt naar de volgende cases, doordat er geen break staat
