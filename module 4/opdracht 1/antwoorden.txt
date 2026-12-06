@@ -1,0 +1,4 @@
+Situatie 2 en 4
+
+Een controlestructuur zoals if/else heb je nodig als 
+het programma een keuze moet maken
