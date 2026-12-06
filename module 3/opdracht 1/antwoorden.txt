@@ -1,0 +1,3 @@
+Een operator is een teken dat een bewerking aangeeft, 
+zoals +, - en ==. Een expressie is een combinatie van 
+waarden en operatoren die een uitkomst oplevert.

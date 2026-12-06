@@ -1,0 +1,6 @@
+a + b word 13 
+a - b word 7
+a x b word 30
+a : b word 3,3 met nog meer 3tjes erachter denk ik
+a % b word 1 want dat geeft de rest van een deling aan
+a ** b word 1000 omdat het 10 tot de macht 3 is (10x10x10) 
