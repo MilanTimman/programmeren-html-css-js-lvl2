@@ -1,0 +1,16 @@
+let x;                  // 1
+x = 10;                 // 2
+let y = x + 5;          // 3
+console.log(y);         // 4
+y++;                    // 5
+
+In welke regels wordt er een nieuwe waarde uitgerekend of toegekend?
+in regel 2, 3 en 5
+
+Welk deel van die regel is de expressie?
+regel 2 = 10
+regel 3 = x + 5
+regel 5 = y++
+
+Welke regel doet helemaal niets met een waarde?
+regel 1 want het heeft niet eens een waarde 
