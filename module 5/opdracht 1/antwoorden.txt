@@ -1,0 +1,5 @@
+Print "Hallo" 50 keer in de console = ja
+Bereken 5 + 10 = nee
+Toon alle producten in een webshop (100+ producten) = ja
+Check of een getal groter is dan 10 = nee
+Maak de tafels van vermenigvuldiging van 1 t/m 10 = ja
